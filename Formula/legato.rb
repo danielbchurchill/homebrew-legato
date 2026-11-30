@@ -20,12 +20,12 @@ class Legato < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/danielbchurchill/legato/releases/download/v0.4.0/legato-server-0.4.0-darwin-arm64.tar.gz"
-      sha256 "009054a75ad0c5ea04f16c2a689bbe801a2e564be1e85b5f2ad2676aafe7f398"
+      url "https://github.com/danielbchurchill/legato/releases/download/v0.5.2/legato-server-0.5.2-darwin-arm64.tar.gz"
+      sha256 "336fb9cfa14c05cc3235bc73eb2caddca057f64f780db019c18c84769ddb8dac"
     end
     on_intel do
-      url "https://github.com/danielbchurchill/legato/releases/download/v0.4.0/legato-server-0.4.0-darwin-x64-baseline.tar.gz"
-      sha256 "7cb96acbf0862a0db56cf1c816f4e12357140c79f04f50b353d9fcb2bb653987"
+      url "https://github.com/danielbchurchill/legato/releases/download/v0.5.2/legato-server-0.5.2-darwin-x64-baseline.tar.gz"
+      sha256 "7c2595aab454111eae8d19c53240e028f5968af2a0a0648a5870b7b03a6ec024"
     end
   end
 
@@ -33,12 +33,12 @@ class Legato < Formula
   # are Legato's daily hosts, and `service do` writes a systemd user unit there.
   on_linux do
     on_arm do
-      url "https://github.com/danielbchurchill/legato/releases/download/v0.4.0/legato-server-0.4.0-linux-arm64.tar.gz"
-      sha256 "be318fd6c6815b3a65b87ae02af1c3c4a6c5f951ab27a1c5d77430055e49936a"
+      url "https://github.com/danielbchurchill/legato/releases/download/v0.5.2/legato-server-0.5.2-linux-arm64.tar.gz"
+      sha256 "a29df6716c3c4bf1eaa25c2094633bb5928208ce27f7888103d8452eedb0d567"
     end
     on_intel do
-      url "https://github.com/danielbchurchill/legato/releases/download/v0.4.0/legato-server-0.4.0-linux-x64-baseline.tar.gz"
-      sha256 "ee5c6e371d3df8d9d965383acab718b7ad10d722c070139f474e2b60a5f8c4e1"
+      url "https://github.com/danielbchurchill/legato/releases/download/v0.5.2/legato-server-0.5.2-linux-x64-baseline.tar.gz"
+      sha256 "376893fcad713a87f8635392b55ead606abcab66ddb5c9bb0fe236c16a2da4b1"
     end
   end
 
